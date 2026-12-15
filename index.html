@@ -64,6 +64,7 @@
 <meta name="twitter:image" content="https://sincereware.net/assets/og.png" />
 <link rel="preload" href="assets/fonts/newsreader-var.woff2" as="font" type="font/woff2" crossorigin />
 <style>
+  .sw-vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
   @font-face { font-family: 'Newsreader'; font-style: normal; font-weight: 300 500; font-display: swap; src: url(assets/fonts/newsreader-var.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
   @font-face { font-family: 'Newsreader'; font-style: italic; font-weight: 400; font-display: swap; src: url(assets/fonts/newsreader-italic.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
   @font-face { font-family: 'IBM Plex Mono'; font-style: normal; font-weight: 400; font-display: swap; src: url(assets/fonts/plexmono-400.woff2) format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
@@ -134,7 +135,7 @@
     <section data-screen-label="Hero" style="padding: clamp(56px, 12vh, 132px) 0 clamp(48px, 9vh, 104px); display: grid; grid-template-columns: minmax(0, 1fr); gap: 0;">
       <div style="display: flex; align-items: center; gap: 16px; margin-bottom: clamp(28px, 6vh, 56px);">
         
-        <span style="font-size: 14px; color: rgba(22,19,15,0.68);">A product standard, version 0.2</span>
+        <span style="font-size: 14px; color: rgba(22,19,15,0.68);">A product standard, version 0.3</span>
       </div>
       <h1 style="font-family: Newsreader, Georgia, serif; font-weight: 300; font-size: clamp(46px, 9.4vw, 132px); line-height: 0.94; letter-spacing: -0.025em; margin: 0; max-width: 15ch; text-wrap: balance;">Software<br>for&nbsp;humans.</h1>
       <div data-garden="1" aria-hidden="true" style="position: relative; height: clamp(190px, 30vh, 300px); margin-top: clamp(18px, 3vh, 34px);">
@@ -224,7 +225,7 @@
             <div style="border-top: 1px solid rgba(22,19,15,0.2); padding: 18px 0 26px;">
               <div style="font-size: 18px; color: rgba(22,19,15,0.68); margin-bottom: 10px; font-family: Newsreader, Georgia, serif; font-style: italic;">iii</div>
               <h3 style="font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: 21px; line-height: 1.2; margin: 0 0 8px;">Honest payment</h3>
-              <p style="font-size: 16px; line-height: 1.62; margin: 0; color: rgba(22,19,15,0.72);">Charging is fine when it funds real value or real cost. The objection is to extraction.</p>
+              <p style="font-size: 16px; line-height: 1.62; margin: 0; color: rgba(22,19,15,0.72);">Charging is fine when it funds real value or real cost. The objection is to extraction. Where a store takes a cut of the price, say so.</p>
             </div>
             <div style="border-top: 1px solid rgba(22,19,15,0.2); padding: 18px 0 26px;">
               <div style="font-size: 18px; color: rgba(22,19,15,0.68); margin-bottom: 10px; font-family: Newsreader, Georgia, serif; font-style: italic;">iv</div>
@@ -234,7 +235,7 @@
             <div style="border-top: 1px solid rgba(22,19,15,0.2); padding: 18px 0 26px;">
               <div style="font-size: 18px; color: rgba(22,19,15,0.68); margin-bottom: 10px; font-family: Newsreader, Georgia, serif; font-style: italic;">v</div>
               <h3 style="font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: 21px; line-height: 1.2; margin: 0 0 8px;">Agency, including the exit</h3>
-              <p style="font-size: 16px; line-height: 1.62; margin: 0; color: rgba(22,19,15,0.72);">Clear pricing, accessible data, and a real way to leave.</p>
+              <p style="font-size: 16px; line-height: 1.62; margin: 0; color: rgba(22,19,15,0.72);">Clear pricing, accessible data, and a real way to leave. Deleting your account ends what you pay, or tells you plainly how to end it.</p>
             </div>
             <div style="border-top: 1px solid rgba(22,19,15,0.2); padding: 18px 0 26px;">
               <div style="font-size: 18px; color: rgba(22,19,15,0.68); margin-bottom: 10px; font-family: Newsreader, Georgia, serif; font-style: italic;">vi</div>
@@ -244,12 +245,37 @@
             <div style="border-top: 1px solid rgba(22,19,15,0.2); padding: 18px 0 26px;">
               <div style="font-size: 18px; color: rgba(22,19,15,0.68); margin-bottom: 10px; font-family: Newsreader, Georgia, serif; font-style: italic;">vii</div>
               <h3 style="font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: 21px; line-height: 1.2; margin: 0 0 8px;">Growth shared with users</h3>
-              <p style="font-size: 16px; line-height: 1.62; margin: 0; color: rgba(22,19,15,0.72);">Where a product runs on recurring support, scale should lower what supporters pay.</p>
+              <p style="font-size: 16px; line-height: 1.62; margin: 0; color: rgba(22,19,15,0.72);">As a product grows, the people who pay for it should gain. How depends on how it charges.</p>
             </div>
             <div style="border-top: 1px solid rgba(22,19,15,0.2); padding: 18px 0 26px;">
               <div style="font-size: 18px; color: rgba(22,19,15,0.68); margin-bottom: 10px; font-family: Newsreader, Georgia, serif; font-style: italic;">viii</div>
               <h3 style="font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: 21px; line-height: 1.2; margin: 0 0 8px;">Inspectable claims</h3>
               <p style="font-size: 16px; line-height: 1.62; margin: 0; color: rgba(22,19,15,0.72);">Every commitment must be checkable in the product itself, and so must what the product tells you is true. That is what the receipt is for.</p>
+            </div>
+          </div>
+          <div style="margin-top: clamp(24px, 4vh, 44px); max-width: 720px;">
+            <div style="font-size: 14px; color: rgba(22,19,15,0.68); margin-bottom: 10px;">Principle vii, by how a product charges</div>
+            <div style="display: grid; gap: 0; border-bottom: 1px solid rgba(22,19,15,0.2);">
+              <div class="sw-grow" style="border-top: 1px solid rgba(22,19,15,0.2); padding: 12px 0; display: grid; grid-template-columns: minmax(0, 170px) minmax(0, 1fr); gap: 4px 24px; align-items: baseline;">
+                <span style="font-family: Newsreader, Georgia, serif; font-size: 19px; color: #16130f;">A subscription</span>
+                <span style="font-size: 16px; line-height: 1.6; margin: 0; color: rgba(22,19,15,0.72);">The price falls for everyone at published steps. That is the Community Rate, below.</span>
+              </div>
+              <div class="sw-grow" style="border-top: 1px solid rgba(22,19,15,0.2); padding: 12px 0; display: grid; grid-template-columns: minmax(0, 170px) minmax(0, 1fr); gap: 4px 24px; align-items: baseline;">
+                <span style="font-family: Newsreader, Georgia, serif; font-size: 19px; color: #16130f;">A one-off purchase</span>
+                <span style="font-size: 16px; line-height: 1.6; margin: 0; color: rgba(22,19,15,0.72);">What you bought stays yours, and what is added later comes without paying again.</span>
+              </div>
+              <div class="sw-grow" style="border-top: 1px solid rgba(22,19,15,0.2); padding: 12px 0; display: grid; grid-template-columns: minmax(0, 170px) minmax(0, 1fr); gap: 4px 24px; align-items: baseline;">
+                <span style="font-family: Newsreader, Georgia, serif; font-size: 19px; color: #16130f;">Donations</span>
+                <span style="font-size: 16px; line-height: 1.6; margin: 0; color: rgba(22,19,15,0.72);">Say what they pay for, and what opens up for everyone as support grows.</span>
+              </div>
+              <div class="sw-grow" style="border-top: 1px solid rgba(22,19,15,0.2); padding: 12px 0; display: grid; grid-template-columns: minmax(0, 170px) minmax(0, 1fr); gap: 4px 24px; align-items: baseline;">
+                <span style="font-family: Newsreader, Georgia, serif; font-size: 19px; color: #16130f;">A service</span>
+                <span style="font-size: 16px; line-height: 1.6; margin: 0; color: rgba(22,19,15,0.72);">The quoted price is the price. No fees that creep in later.</span>
+              </div>
+              <div class="sw-grow" style="border-top: 1px solid rgba(22,19,15,0.2); padding: 12px 0; display: grid; grid-template-columns: minmax(0, 170px) minmax(0, 1fr); gap: 4px 24px; align-items: baseline;">
+                <span style="font-family: Newsreader, Georgia, serif; font-size: 19px; color: #16130f;">Nothing charged</span>
+                <span style="font-size: 16px; line-height: 1.6; margin: 0; color: rgba(22,19,15,0.72);">Nothing to test.</span>
+              </div>
             </div>
           </div>
           <div style="margin-top: clamp(20px, 4vh, 40px); border-left: 3px solid #e23b28; padding: 4px 0 4px 18px; max-width: 62ch;">
@@ -291,12 +317,12 @@
                   <span>Many supporters</span>
                 </div>
               </div>
-              <figcaption style="font-size: 13.5px; line-height: 1.55; color: rgba(22,19,15,0.68); margin-top: 12px; max-width: 46ch;">This shows the shape only. Real thresholds are worked out from net revenue after fees, tax, support, development time and a cash buffer, never picked because the number looks tidy.</figcaption>
+              <figcaption style="font-size: 13.5px; line-height: 1.55; color: rgba(22,19,15,0.68); margin-top: 12px; max-width: 46ch;">This shows the shape only. Each product publishes its real steps on its receipt, before anyone pays.</figcaption>
             </figure>
             <div style="display: grid; gap: 0;">
               <div style="border-top: 1px solid rgba(22,19,15,0.2); padding: 14px 0 18px;">
                 <h3 style="font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: 19px; margin: 0 0 6px;">Everyone pays less as more join</h3>
-                <p style="font-size: 16px; line-height: 1.6; margin: 0; color: rgba(22,19,15,0.72);">Steps are published in advance. When one is reached, every subscriber drops to the new price. The price rises only with notice.</p>
+                <p style="font-size: 16px; line-height: 1.6; margin: 0; color: rgba(22,19,15,0.72);">Steps are published in advance. When one is reached, every subscriber drops to the new price, app store buyers included. The price rises only with notice.</p>
               </div>
               <div style="border-top: 1px solid rgba(22,19,15,0.2); border-bottom: 1px solid rgba(22,19,15,0.2); padding: 14px 0 18px;">
                 <h3 style="font-family: Newsreader, Georgia, serif; font-weight: 400; font-size: 19px; margin: 0 0 6px;">Only for real ongoing cost</h3>
@@ -315,25 +341,53 @@
         </div>
         <div>
           <h2 style="font-family: Newsreader, Georgia, serif; font-weight: 300; font-size: clamp(30px, 4.4vw, 54px); line-height: 1.06; letter-spacing: -0.02em; margin: 0 0 12px; max-width: 22ch;">How our own products score.</h2>
-          <p style="font-size: 16.5px; line-height: 1.7; margin: 0 0 clamp(20px, 3vh, 32px); color: rgba(22,19,15,0.78); max-width: 56ch;">Each product scored against the eight principles, gaps included. &ldquo;Not yet&rdquo; means there's nothing to test, like a payment principle in a product that charges nothing.</p>
+          <p style="font-size: 16.5px; line-height: 1.7; margin: 0 0 clamp(20px, 3vh, 32px); color: rgba(22,19,15,0.78); max-width: 56ch;">Each product checked against the eight principles, one by one, gaps included. These are our own checks: nobody audits anybody, so each line is something you can check yourself.</p>
           <div style="display: grid; gap: 0; border-bottom: 1px solid rgba(22,19,15,0.2);">
-              <div class="sw-prac" style="border-top: 1px solid rgba(22,19,15,0.2); padding: 16px 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 6px 24px; align-items: baseline;">
-                <span><a href="https://consistently.app/" target="_blank" rel="noopener" style="font-family: Newsreader, Georgia, serif; font-size: 22px; color: #16130f;">Consistently</a><br><span style="font-family: inherit; font-size: 14.5px; line-height: 1.5; color: rgba(22,19,15,0.68);">A habit tracker. Tap each day you keep a habit, and watch the days add up by week, month and year.</span></span>
-                <span style="font-size: 15.5px; line-height: 1.55; color: rgba(22,19,15,0.78);"><span style="font-size: 14.5px; color: rgba(22,19,15,0.68); color: #16130f; font-weight: 600;">8 of 8 met</span><br>Plus is live on the Community Rate: the price falls for everyone as supporters grow.</span>
-                <span style="font-size: 14px; color: rgba(22,19,15,0.68);"><a href="https://consistently.app/receipt" target="_blank" rel="noopener" style="color:#1b3fd0;">Receipt &rarr;</a></span>
+              <div class="sw-prac" style="border-top: 1px solid rgba(22,19,15,0.2); padding: 20px 0 22px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px 40px; align-items: start;">
+                <div><a href="https://consistently.app/" target="_blank" rel="noopener" style="font-family: Newsreader, Georgia, serif; font-size: 22px; color: #16130f;">Consistently</a><p style="font-size: 14.5px; line-height: 1.5; color: rgba(22,19,15,0.68); margin: 4px 0 12px; max-width: 34ch;">A habit tracker. Tap each day you keep a habit, and watch the days add up by week, month and year.</p><p style="font-size: 14.5px; margin: 0 0 4px; color: #16130f; font-weight: 600;">7 met &middot; 1 partly</p><p style="font-size: 14px; margin: 0; color: rgba(22,19,15,0.68);">Last checked 15 Dec 2026 &middot; <a href="https://consistently.app/receipt" target="_blank" rel="noopener" style="color:#1b3fd0;">Receipt &rarr;</a></p></div>
+                <ul style="list-style: none; margin: 0; padding: 0; display: grid; gap: 9px;">
+                  <li style="display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 0 10px; font-size: 15px; line-height: 1.45; color: rgba(22,19,15,0.78);"><span aria-hidden="true" style="color:#3f7a48; font-weight:600;">&#10003;</span><span><span style="color:#16130f; font-weight: 600;">Useful and restrained</span><span class="sw-vh"> (met)</span><br>The whole habit tracker is free. Plus adds extras. No ads.</span></li>
+                  <li style="display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 0 10px; font-size: 15px; line-height: 1.45; color: rgba(22,19,15,0.78);"><span aria-hidden="true" style="color:#3f7a48; font-weight:600;">&#10003;</span><span><span style="color:#16130f; font-weight: 600;">Users are not inventory</span><span class="sw-vh"> (met)</span><br>No ads, data never sold. Usage stats can be turned off.</span></li>
+                  <li style="display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 0 10px; font-size: 15px; line-height: 1.45; color: rgba(22,19,15,0.78);"><span aria-hidden="true" style="color:#b0651a; font-weight:600;">~</span><span><span style="color:#16130f; font-weight: 600;">Honest payment</span><span class="sw-vh"> (partly)</span><br>The Plus price is shown before you join. Cancel any time. The receipt doesn&rsquo;t yet say the app stores take a cut.</span></li>
+                  <li style="display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 0 10px; font-size: 15px; line-height: 1.45; color: rgba(22,19,15,0.78);"><span aria-hidden="true" style="color:#3f7a48; font-weight:600;">&#10003;</span><span><span style="color:#16130f; font-weight: 600;">No unjustified subscriptions</span><span class="sw-vh"> (met)</span><br>The always-free list is published in the Terms.</span></li>
+                  <li style="display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 0 10px; font-size: 15px; line-height: 1.45; color: rgba(22,19,15,0.78);"><span aria-hidden="true" style="color:#3f7a48; font-weight:600;">&#10003;</span><span><span style="color:#16130f; font-weight: 600;">Agency, including the exit</span><span class="sw-vh"> (met)</span><br>Export everything. Deleting your account deletes your data and stops Plus.</span></li>
+                  <li style="display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 0 10px; font-size: 15px; line-height: 1.45; color: rgba(22,19,15,0.78);"><span aria-hidden="true" style="color:#3f7a48; font-weight:600;">&#10003;</span><span><span style="color:#16130f; font-weight: 600;">No behavioural coercion</span><span class="sw-vh"> (met)</span><br>Counts only go up. A missed day takes nothing away.</span></li>
+                  <li style="display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 0 10px; font-size: 15px; line-height: 1.45; color: rgba(22,19,15,0.78);"><span aria-hidden="true" style="color:#3f7a48; font-weight:600;">&#10003;</span><span><span style="color:#16130f; font-weight: 600;">Growth shared with users</span><span class="sw-vh"> (met)</span><br>Plus gets cheaper at published supporter counts, in the app stores too.</span></li>
+                  <li style="display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 0 10px; font-size: 15px; line-height: 1.45; color: rgba(22,19,15,0.78);"><span aria-hidden="true" style="color:#3f7a48; font-weight:600;">&#10003;</span><span><span style="color:#16130f; font-weight: 600;">Inspectable claims</span><span class="sw-vh"> (met)</span><br>A public receipt lists what&rsquo;s free, what&rsquo;s paid, your data and known gaps.</span></li>
+                </ul>
               </div>
-              <div class="sw-prac" style="border-top: 1px solid rgba(22,19,15,0.2); padding: 16px 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 6px 24px; align-items: baseline;">
-                <span><a href="https://etyma.cc/" target="_blank" rel="noopener" style="font-family: Newsreader, Georgia, serif; font-size: 22px; color: #16130f;">etyma.</a><br><span style="font-family: inherit; font-size: 14.5px; line-height: 1.5; color: rgba(22,19,15,0.68);">A daily word game. Trace an English word back through older languages to its root.</span></span>
-                <span style="font-size: 15.5px; line-height: 1.55; color: rgba(22,19,15,0.78);"><span style="font-size: 14.5px; color: rgba(22,19,15,0.68); color: #16130f; font-weight: 600;">8 of 8 met</span><br>Plus is on the Community Rate on the web and in both app stores. The store price drops haven&rsquo;t had to run yet.</span>
-                <span style="font-size: 14px; color: rgba(22,19,15,0.68);"><a href="https://etyma.cc/receipt" target="_blank" rel="noopener" style="color:#1b3fd0;">Receipt &rarr;</a></span>
+              <div class="sw-prac" style="border-top: 1px solid rgba(22,19,15,0.2); padding: 20px 0 22px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px 40px; align-items: start;">
+                <div><a href="https://etyma.cc/" target="_blank" rel="noopener" style="font-family: Newsreader, Georgia, serif; font-size: 22px; color: #16130f;">etyma.</a><p style="font-size: 14.5px; line-height: 1.5; color: rgba(22,19,15,0.68); margin: 4px 0 12px; max-width: 34ch;">A daily word game. Trace an English word back through older languages to its root.</p><p style="font-size: 14.5px; margin: 0 0 4px; color: #16130f; font-weight: 600;">8 of 8 met</p><p style="font-size: 14px; margin: 0; color: rgba(22,19,15,0.68);">Last checked 15 Dec 2026 &middot; <a href="https://etyma.cc/receipt" target="_blank" rel="noopener" style="color:#1b3fd0;">Receipt &rarr;</a></p></div>
+                <ul style="list-style: none; margin: 0; padding: 0; display: grid; gap: 9px;">
+                  <li style="display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 0 10px; font-size: 15px; line-height: 1.45; color: rgba(22,19,15,0.78);"><span aria-hidden="true" style="color:#3f7a48; font-weight:600;">&#10003;</span><span><span style="color:#16130f; font-weight: 600;">Useful and restrained</span><span class="sw-vh"> (met)</span><br>Every puzzle free, no ads, no account needed.</span></li>
+                  <li style="display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 0 10px; font-size: 15px; line-height: 1.45; color: rgba(22,19,15,0.78);"><span aria-hidden="true" style="color:#3f7a48; font-weight:600;">&#10003;</span><span><span style="color:#16130f; font-weight: 600;">Users are not inventory</span><span class="sw-vh"> (met)</span><br>No ads, data never sold. Analytics kept two months.</span></li>
+                  <li style="display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 0 10px; font-size: 15px; line-height: 1.45; color: rgba(22,19,15,0.78);"><span aria-hidden="true" style="color:#3f7a48; font-weight:600;">&#10003;</span><span><span style="color:#16130f; font-weight: 600;">Honest payment</span><span class="sw-vh"> (met)</span><br>Price shown in your currency, tax included, before you pay.</span></li>
+                  <li style="display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 0 10px; font-size: 15px; line-height: 1.45; color: rgba(22,19,15,0.78);"><span aria-hidden="true" style="color:#3f7a48; font-weight:600;">&#10003;</span><span><span style="color:#16130f; font-weight: 600;">No unjustified subscriptions</span><span class="sw-vh"> (met)</span><br>Plus adds extras. Every puzzle stays free without it.</span></li>
+                  <li style="display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 0 10px; font-size: 15px; line-height: 1.45; color: rgba(22,19,15,0.78);"><span aria-hidden="true" style="color:#3f7a48; font-weight:600;">&#10003;</span><span><span style="color:#16130f; font-weight: 600;">Agency, including the exit</span><span class="sw-vh"> (met)</span><br>Account page: download your data or delete the account.</span></li>
+                  <li style="display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 0 10px; font-size: 15px; line-height: 1.45; color: rgba(22,19,15,0.78);"><span aria-hidden="true" style="color:#3f7a48; font-weight:600;">&#10003;</span><span><span style="color:#16130f; font-weight: 600;">No behavioural coercion</span><span class="sw-vh"> (met)</span><br>Reminders are opt-in, app only, and skipped once you&rsquo;ve played.</span></li>
+                  <li style="display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 0 10px; font-size: 15px; line-height: 1.45; color: rgba(22,19,15,0.78);"><span aria-hidden="true" style="color:#3f7a48; font-weight:600;">&#10003;</span><span><span style="color:#16130f; font-weight: 600;">Growth shared with users</span><span class="sw-vh"> (met)</span><br>Price falls at 125, 600 and 2,500 supporters, with the live count shown.</span></li>
+                  <li style="display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 0 10px; font-size: 15px; line-height: 1.45; color: rgba(22,19,15,0.78);"><span aria-hidden="true" style="color:#3f7a48; font-weight:600;">&#10003;</span><span><span style="color:#16130f; font-weight: 600;">Inspectable claims</span><span class="sw-vh"> (met)</span><br>Every claim here is on etyma.cc/receipt.</span></li>
+                </ul>
               </div>
-              <div class="sw-prac" style="border-top: 1px solid rgba(22,19,15,0.2); padding: 16px 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 6px 24px; align-items: baseline;">
-                <span><a href="https://1901.fyi/" target="_blank" rel="noopener" style="font-family: Newsreader, Georgia, serif; font-size: 22px; color: #16130f;">1901</a><br><span style="font-family: inherit; font-size: 14.5px; line-height: 1.5; color: rgba(22,19,15,0.68);">Australia&rsquo;s public records in one place: votes, donations, contracts and figures for your suburb, each with its source and date.</span></span>
-                <span style="font-size: 15.5px; line-height: 1.55; color: rgba(22,19,15,0.78);"><span style="font-size: 14.5px; color: rgba(22,19,15,0.68); color: #16130f; font-weight: 600;">7 met &middot; 1 doesn't apply yet</span><br>Open data, no ads ever, a published receipt, account deletion and a usage-stats switch on every page. Nothing on 1901 costs money: donations are optional, buy nothing, and the support page says what they pay for. Growth shared with users doesn't apply yet, because support is one-off donations only.</span>
-                <span style="font-size: 14px; color: rgba(22,19,15,0.68);"><a href="https://1901.fyi/receipt" target="_blank" rel="noopener" style="color:#1b3fd0;">Receipt &rarr;</a></span>
+              <div class="sw-prac" style="border-top: 1px solid rgba(22,19,15,0.2); padding: 20px 0 22px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px 40px; align-items: start;">
+                <div><a href="https://1901.fyi/" target="_blank" rel="noopener" style="font-family: Newsreader, Georgia, serif; font-size: 22px; color: #16130f;">1901</a><p style="font-size: 14.5px; line-height: 1.5; color: rgba(22,19,15,0.68); margin: 4px 0 12px; max-width: 34ch;">Australia&rsquo;s public records in one place: votes, donations, contracts and figures for your suburb, each with its source and date.</p><p style="font-size: 14.5px; margin: 0 0 4px; color: #16130f; font-weight: 600;">4 met &middot; 3 partly &middot; 1 gap</p><p style="font-size: 14px; margin: 0; color: rgba(22,19,15,0.68);">Last checked 15 Dec 2026 &middot; <a href="https://1901.fyi/receipt" target="_blank" rel="noopener" style="color:#1b3fd0;">Receipt &rarr;</a></p></div>
+                <ul style="list-style: none; margin: 0; padding: 0; display: grid; gap: 9px;">
+                  <li style="display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 0 10px; font-size: 15px; line-height: 1.45; color: rgba(22,19,15,0.78);"><span aria-hidden="true" style="color:#b0651a; font-weight:600;">~</span><span><span style="color:#16130f; font-weight: 600;">Useful and restrained</span><span class="sw-vh"> (partly)</span><br>One job: public records, each with its source and date. Some sections are still marked Preview.</span></li>
+                  <li style="display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 0 10px; font-size: 15px; line-height: 1.45; color: rgba(22,19,15,0.78);"><span aria-hidden="true" style="color:#b0651a; font-weight:600;">~</span><span><span style="color:#16130f; font-weight: 600;">Users are not inventory</span><span class="sw-vh"> (partly)</span><br>No ads. Usage stats are on by default, one tap off.</span></li>
+                  <li style="display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 0 10px; font-size: 15px; line-height: 1.45; color: rgba(22,19,15,0.78);"><span aria-hidden="true" style="color:#3f7a48; font-weight:600;">&#10003;</span><span><span style="color:#16130f; font-weight: 600;">Honest payment</span><span class="sw-vh"> (met)</span><br>Records are free to read. Optional support says who receives it.</span></li>
+                  <li style="display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 0 10px; font-size: 15px; line-height: 1.45; color: rgba(22,19,15,0.78);"><span aria-hidden="true" style="color:#3f7a48; font-weight:600;">&#10003;</span><span><span style="color:#16130f; font-weight: 600;">No unjustified subscriptions</span><span class="sw-vh"> (met)</span><br>No subscriptions or paid tiers. Nothing is behind a paywall.</span></li>
+                  <li style="display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 0 10px; font-size: 15px; line-height: 1.45; color: rgba(22,19,15,0.78);"><span aria-hidden="true" style="color:#3f7a48; font-weight:600;">&#10003;</span><span><span style="color:#16130f; font-weight: 600;">Agency, including the exit</span><span class="sw-vh"> (met)</span><br>Open public API. The account page downloads your data and deletes your account.</span></li>
+                  <li style="display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 0 10px; font-size: 15px; line-height: 1.45; color: rgba(22,19,15,0.78);"><span aria-hidden="true" style="color:#3f7a48; font-weight:600;">&#10003;</span><span><span style="color:#16130f; font-weight: 600;">No behavioural coercion</span><span class="sw-vh"> (met)</span><br>No streaks, notifications, countdowns or paywall.</span></li>
+                  <li style="display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 0 10px; font-size: 15px; line-height: 1.45; color: rgba(22,19,15,0.78);"><span aria-hidden="true" style="color:#c42f1f; font-weight:600;">&times;</span><span><span style="color:#16130f; font-weight: 600;">Growth shared with users</span><span class="sw-vh"> (gap)</span><br>The support page says what donations pay for, not yet what more support opens up.</span></li>
+                  <li style="display: grid; grid-template-columns: 18px minmax(0, 1fr); gap: 0 10px; font-size: 15px; line-height: 1.45; color: rgba(22,19,15,0.78);"><span aria-hidden="true" style="color:#b0651a; font-weight:600;">~</span><span><span style="color:#16130f; font-weight: 600;">Inspectable claims</span><span class="sw-vh"> (partly)</span><br>Every figure shows its source and date. Accuracy checks are still uneven across sections.</span></li>
+                </ul>
+              </div>
+              <div class="sw-prac" style="border-top: 1px solid rgba(22,19,15,0.2); padding: 20px 0 22px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px 40px; align-items: start;">
+                <div><span style="font-family: Newsreader, Georgia, serif; font-size: 22px; color: #16130f;">twinsie</span><p style="font-size: 14.5px; line-height: 1.5; color: rgba(22,19,15,0.68); margin: 4px 0 12px; max-width: 34ch;">Three word games for people who think alike. Or think they do.</p><p style="font-size: 14.5px; margin: 0; color: #16130f; font-weight: 600;">In testing, not scored yet</p></div>
+                <p style="font-size: 15px; line-height: 1.55; margin: 0; color: rgba(22,19,15,0.78); max-width: 46ch;">Being built to the standard from the start. It gets its checklist and its receipt before it launches, not after.</p>
               </div>
           </div>
-          <p style="font-size: 14px; color: rgba(22,19,15,0.68); margin: 14px 0 0;">Checked 18 Nov 2026</p>
+          <p style="font-size: 14px; color: rgba(22,19,15,0.68); margin: 14px 0 0;"><span aria-hidden="true" style="color:#3f7a48; font-weight:600;">&#10003;</span> met &nbsp; <span aria-hidden="true" style="color:#b0651a; font-weight:600;">~</span> partly &nbsp; <span aria-hidden="true" style="color:#c42f1f; font-weight:600;">&times;</span> gap</p>
         </div>
       </div>
     </section>
@@ -371,8 +425,8 @@
 
   <footer style="border-top: 1px solid rgba(22,19,15,0.16); margin-top: clamp(16px, 3vh, 32px);">
     <div style="max-width: 1180px; margin: 0 auto; padding: 18px clamp(20px, 5vw, 64px) 26px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 6px 24px; font-size: 13px; line-height: 1.7; color: rgba(22,19,15,0.62);">
-      <span>Sincereware v0.2 &middot; a product standard by <a href="https://hevin.design">hevin.design</a></span>
-      <span>v0.2, Nov 2026: one line for tools and games; claims cover what a product says is true; recurring prices need real ongoing cost.</span>
+      <span>Sincereware v0.3 &middot; a product standard by <a href="https://hevin.design">hevin.design</a></span>
+      <span>v0.3, Dec 2026: growth is shared in the way that fits how a product charges; leaving ends what you pay; a store&rsquo;s cut is said out loud.</span>
       <span style="flex-basis: 100%;">This page counts visits with Google Analytics. Never sold, never used for ads, kept 2 months. <button type="button" id="usage-toggle" aria-pressed="true" style="font: inherit; color: #1b3fd0; background: none; border: 0; padding: 0; cursor: pointer; text-decoration: underline;">usage stats: on</button> &middot; <a href="/privacy">Privacy</a></span>
     </div>
   </footer>
